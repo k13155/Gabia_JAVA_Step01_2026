@@ -1,0 +1,46 @@
+package chapter05;
+
+public class Example01 {
+	/*
+	 * 사각형의 넓이를 계산하는 메소드 calculateArea 를 오버로딩 하여 가로와 세로길이, 그리고 한 변의 길이를 받아서 계산할 수 있게
+	 * 만들어보세요. 
+	 * 사각형 넓이 계산(직사각형) = 가로 x 세로(매개변수 2개) 가로 5.0, 세로 3.0 
+	 * 정사각형 둘레 계산(정사각형) = 한 변의 길이 x 4(매개변수 1개) 한 변의 길이는 4.5
+	 */
+
+	public  double calculateArea(double a, double b) {
+		
+		double result = a*b;
+		return result;
+		
+		//return a*b;
+		
+	}
+	public  double calculateArea(double a) {
+		
+		double result = a*4;
+		return result;
+	}
+	//------------------------------------------------------------------------
+	
+	public static void main(String[] args) {
+		
+		// 객체생성하기
+		Example01 rectangle = new Example01();	
+		double area1 = rectangle.calculateArea(5.0, 3.0);
+		double area2 = rectangle.calculateArea(4.5);
+		
+		System.out.println("직사각형의 넓이: " + area1);
+		System.out.println("정사각형의 둘레: " + area2);
+
+	}
+	/* 내가한 거
+	public double sum(double a, double b)
+	{
+		double result = a * b;
+		return result;
+	}
+	
+	public static double num()
+	 */
+}
